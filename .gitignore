@@ -1,0 +1,8 @@
+# Android build caches and generated outputs
+android/.gradle/
+android/**/build/
+
+# Local IDE and OS files
+.DS_Store
+.idea/
+*.iml
